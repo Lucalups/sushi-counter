@@ -1,0 +1,6 @@
+# Dati personali dell'app (record e sessione): non vanno su GitHub
+sushi_record_pro.json
+
+# Python
+__pycache__/
+*.pyc
