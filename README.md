@@ -15,13 +15,14 @@ Sushi Counter è una piccola app in Python/Tkinter per contare i pezzi di sushi 
 
 ## Come usarla
 
-Il modo più semplice è scaricare il file `sushi_counter.py` e aprirlo direttamente con **PyDroid 3**: l’app si aprirà già pronta, senza dover copiare e incollare tutto il codice.
+Il modo più semplice è scaricare il file `sushi_counter.py`, aprire **PyDroid 3** e caricare il file da lì: l’app si aprirà già pronta, senza dover copiare e incollare tutto il codice.
 
 1. Scarica il file `sushi_counter.py` da questo repository.
-2. Aprilo con PyDroid 3.
-3. Premi il pulsante Play per avviare l’app.
-4. Scegli una categoria e tocca **+ Aggiungi pezzo** ogni volta che mangi un pezzo.
-5. A fine mangiata, tocca **Fine mangiata • Riepilogo** per vedere lo scontrino finale.
+2. Apri PyDroid 3.
+3. Tocca **Open** e seleziona il file `sushi_counter.py` dalla cartella Download.
+4. Premi il pulsante Play per avviare l’app.
+5. Scegli una categoria e tocca **+ Aggiungi pezzo** ogni volta che mangi un pezzo.
+6. A fine mangiata, tocca **Fine mangiata • Riepilogo** per vedere lo scontrino finale.
 
 Se preferisci, puoi anche copiare manualmente il codice in un nuovo file Python dentro PyDroid 3: il risultato è lo stesso.
 
