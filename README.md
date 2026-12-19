@@ -39,3 +39,7 @@ Se hai un’idea o trovi un problema, puoi aprire una issue. Le leggo volentieri
 ## Stato del progetto
 
 Questo è un progetto personale, curato nel tempo libero. Se riceverà interesse e suggerimenti utili, continuerò a migliorarlo e a farlo crescere.
+
+## Licenza
+
+Sushi Counter può essere scaricato e usato per uso personale. I miglioramenti possono essere proposti sul repository originale tramite issue o pull request. Non è consentito ripubblicare o redistribuire il codice, originale o modificato, in altri repository o in altre forme senza permesso scritto di Lucalups. Vedi il file `LICENSE` per i dettagli.
